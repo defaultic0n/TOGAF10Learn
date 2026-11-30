@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Offline-capable TOGAF 10 study guide with lessons, quizzes and progress tracking.">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="TOGAF 10">
+  <title>TOGAF 10 Study Guide</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>TOGAF 10 Study Guide</h1>
+    <div class="progress-pill" id="progressPill" aria-live="polite">0 / 0</div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1">
+    <noscript>This study guide needs JavaScript enabled.</noscript>
+  </main>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#learn" data-tab="learn">Learn</a>
+    <a href="#quiz" data-tab="quiz">Quiz</a>
+    <a href="#progress" data-tab="progress">Progress</a>
+  </nav>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

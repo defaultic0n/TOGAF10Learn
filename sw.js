@@ -1,4 +1,4 @@
-const CACHE = "togaf10-v1";
+const CACHE = "togaf10-v2";
 const ASSETS = [
   "./",
   "./index.html",

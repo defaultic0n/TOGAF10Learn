@@ -1,6 +1,6 @@
 # TOGAF 10 Study Guide (PWA)
 
-A small, dependency-free study app for TOGAF 10 Fundamental Content. Seven lessons, a 19-question quiz with instant feedback, and progress tracking. It installs to your phone's home screen and works offline after the first visit.
+A small, dependency-free study app for TOGAF 10 Fundamental Content. Thirteen lessons, a 42-question quiz with instant feedback, and progress tracking. It installs to your phone's home screen and works offline after the first visit.
 
 ## Files
 
